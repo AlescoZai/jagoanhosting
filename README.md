@@ -6,9 +6,9 @@ Aplikasi web untuk mengelola data penghuni, rumah, iuran bulanan, dan pengeluara
 
 ## Tech Stack
 
-Backend: Laravel 13, PHP 8.3, Sanctum
-Frontend: React + Vite, Tailwind CSS, shadcn/ui, Tanstack Query
-Database: MySQL
+- Backend: Laravel 13, PHP 8.3, Sanctum
+- Frontend: React + Vite, Tailwind CSS, shadcn/ui,Tanstack Query
+- Database: MySQL
 
 ---
 
